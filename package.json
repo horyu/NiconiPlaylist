@@ -31,7 +31,7 @@
     "@types/bun": "1.5.0",
     "@wxt-dev/module-solid": "1.1.4",
     "eslint-plugin-solid": "0.20.1",
-    "oxlint-tailwindcss": "1.17.3",
+    "oxlint-tailwindcss": "1.17.4",
     "tailwindcss": "4.3.5",
     "wxt": "0.21.5"
   },
