@@ -21,7 +21,7 @@
     "test:watch": "bun test --watch"
   },
   "dependencies": {
-    "@voidzero-dev/vite-plus-core": "8.4.4001",
+    "@voidzero-dev/vite-plus-core": "8.4.5000",
     "solid-js": "1.9.21",
     "vite-plus": "1.11.1"
   },
@@ -36,6 +36,6 @@
     "wxt": "0.21.5"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4001"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000"
   }
 }
